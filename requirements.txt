@@ -1,0 +1,14 @@
+pyrogram==2.0.106
+tgcrypto
+pyromod
+yt-dlp
+pytube
+aiohttp
+aiofiles
+requests
+m3u8
+pytz
+cloudscraper
+beautifulsoup4
+pycryptodome
+ffmpeg-python
